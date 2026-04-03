@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Gorra New Era 59FIFTY",
+    "precio": 45000,
+    "imagen": "https://www.newera.com.ar/cdn/shop/files/60862617_59FIFTY_MLB_SUEDE_VISOR_NEYYAN_BLK_BRWN_3QL.jpg?v=1771506758&width=770"
+  },
+  {
+    "id": 2,
+    "nombre": "Camiseta Banfield Oficial",
+    "precio": 60000,
+    "imagen": "https://acdn-us.mitiendanube.com/stores/001/349/682/products/jmt_6878-a54c8a0e3ebacad52017734294862971-480-0.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "Buzo Oversize Básico",
+    "precio": 35000,
+    "imagen": "https://acdn-us.mitiendanube.com/stores/002/485/887/products/hoodie-front-b7395f1b0b12b5f03717732509845629-1024-1024.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Pantalón Cargo",
+    "precio": 52000,
+    "imagen": "https://image.made-in-china.com/365f3j00whFkMpfBElzL/Pantalones-de-mezclilla-para-hombres-2026-Jeans-apilados-desgastados-y-rasgados-moda-urbana-fabricantes-de-jeans-de-mezclilla-para-hombres-de-alta-calidad.webp"
+  }
+]

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drill CapStore - Entrega Final</title>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header class="header-tienda">
+        <h1>Drill CapStore</h1>
+    </header>
+    <div class="contenedor-buscador">
+        <input type="text" id="buscador" placeholder="Buscar productos por nombre...">
+    </div>
+
+    <main class="contenedor-principal">
+        <section id="contenedor-productos" class="grilla-productos"></section>
+
+        <aside class="panel-carrito">
+            <h2>Tu Carrito</h2>
+            <div id="contenedor-carrito"></div>
+            <h3 id="total-carrito">Total: $0</h3>
+            
+            <button id="btn-vaciar" class="btn-vaciar">Vaciar Carrito</button>
+            <button id="btn-comprar" class="btn-finalizar">Finalizar Compra</button>
+        </aside>
+    </main>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="app.js"></script>
+</body>
+</html>
